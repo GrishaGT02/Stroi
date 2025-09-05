@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Stroi/static/css/main.90d423fc.css",
+    "main.js": "/Stroi/static/js/main.3f1cd102.js",
+    "static/js/453.1c8231da.chunk.js": "/Stroi/static/js/453.1c8231da.chunk.js",
+    "static/media/ladozhskiy-mayak.jpg": "/Stroi/static/media/ladozhskiy-mayak.fa6152d4e1e22e5d2461.jpg",
+    "static/media/dom-gb-074-22.jpg": "/Stroi/static/media/dom-gb-074-22.66d4529eef196f164a8c.jpg",
+    "static/media/sertolovo.jpg": "/Stroi/static/media/sertolovo.ef2647e42ca7ed6df2fd.jpg",
+    "static/media/dom-gb-043-21.jpg": "/Stroi/static/media/dom-gb-043-21.968f59499b83e73a51c6.jpg",
+    "static/media/Исполнит.дир-optimized.png": "/Stroi/static/media/Исполнит.дир-optimized.47b48cb32ffc37b29c78.png",
+    "static/media/fon.png": "/Stroi/static/media/fon.6d9172f779c87b303357.png",
+    "static/media/services-2-optimized.jpg": "/Stroi/static/media/services-2-optimized.8bfb1a472d859e2858ac.jpg",
+    "static/media/services-1-optimized.jpg": "/Stroi/static/media/services-1-optimized.2d05c09ff465104cccc7.jpg",
+    "static/media/services-3-optimized.jpg": "/Stroi/static/media/services-3-optimized.bca46e721ddc49367c53.jpg",
+    "static/media/services-4-optimized.jpg": "/Stroi/static/media/services-4-optimized.896c276f434e45b863de.jpg",
+    "static/media/logo.svg": "/Stroi/static/media/logo.7764c74ec6a0d153e961dd9f13581e96.svg",
+    "static/media/widget-3.svg": "/Stroi/static/media/widget-3.83fce6bc62f9d030e9afe7be8a77ee31.svg",
+    "static/media/widget-2.svg": "/Stroi/static/media/widget-2.9a58e11825258de04db3ef5e0ae9a320.svg",
+    "static/media/whatsapp.svg": "/Stroi/static/media/whatsapp.0d46eaa02b93ba0691194e5ab93538f3.svg",
+    "index.html": "/Stroi/index.html",
+    "static/media/telegram.svg": "/Stroi/static/media/telegram.f24cb9ae1bf0fb1caae8fc8faa6eb33b.svg",
+    "static/media/geo.svg": "/Stroi/static/media/geo.96b26cb89d61e48799fb1af5bdb0c54b.svg",
+    "static/media/widget-1.svg": "/Stroi/static/media/widget-1.bf091a82d2c4399249a6768455718a1a.svg",
+    "static/media/logo_sm.svg": "/Stroi/static/media/logo_sm.c98a5d614b8df2d17e52fbfc76deef29.svg",
+    "main.90d423fc.css.map": "/Stroi/static/css/main.90d423fc.css.map",
+    "main.3f1cd102.js.map": "/Stroi/static/js/main.3f1cd102.js.map",
+    "453.1c8231da.chunk.js.map": "/Stroi/static/js/453.1c8231da.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.90d423fc.css",
+    "static/js/main.3f1cd102.js"
+  ]
+}
